@@ -4,7 +4,7 @@
 
 PhD student in Computer Science and Technology at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/).
 
-I study how vision-language models interpret pathology slides. I’m especially interested in what happens when the image and the text disagree.
+I work on pathology foundation models and the environments used to train and evaluate them. I study how models navigate whole slides, reason across magnifications, and respond to missing or misleading evidence.
 
 **[Academic homepage](https://hzmhanzhaoming-sudo.github.io/)** &nbsp; · &nbsp; [Hugging Face](https://huggingface.co/hanzhaoming)
 
@@ -16,9 +16,8 @@ I study how vision-language models interpret pathology slides. I’m especially 
 
 Six paired tests probe how 16 models respond to missing images, conflicting descriptions and misleading hints across 1,200 pathology questions.
 
-### Related work
 
-[**AdaptivePath**](https://github.com/G14nTDo4/AdaptivePath) &nbsp; · &nbsp; Chen et al., 2026 &nbsp; · &nbsp; [Paper](https://arxiv.org/abs/2608.08648)
+[**AdaptivePath**](https://github.com/G14nTDo4/AdaptivePath) &nbsp; · &nbsp; Active perception, 2026
 
 AdaptivePath selects regions to inspect at increasing magnifications and combines the visual evidence to answer questions about whole pathology slides.
 
