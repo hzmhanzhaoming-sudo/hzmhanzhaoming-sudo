@@ -16,6 +16,12 @@ I study how vision-language models interpret pathology slides. I’m especially 
 
 Six paired tests probe how 16 models respond to missing images, conflicting descriptions and misleading hints across 1,200 pathology questions.
 
+### Related work
+
+[**AdaptivePath**](https://github.com/G14nTDo4/AdaptivePath) &nbsp; · &nbsp; Chen et al., 2026 &nbsp; · &nbsp; [Paper](https://arxiv.org/abs/2608.08648)
+
+AdaptivePath selects regions to inspect at increasing magnifications and combines the visual evidence to answer questions about whole pathology slides.
+
 ### Education
 
 - **Harbin Institute of Technology, Shenzhen** · PhD in Computer Science and Technology · Sep 2026 – present
