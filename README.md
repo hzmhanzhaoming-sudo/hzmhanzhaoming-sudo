@@ -14,14 +14,13 @@ I build training and evaluation environments for **pathology foundation models**
 
 #### [PathologyHallucinationBench](https://github.com/hzmhanzhaoming-sudo/PathologyHallucinationBench) &nbsp; · &nbsp; arXiv preprint, December 2026
 
-**[Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology](https://arxiv.org/abs/2612.36374)**
+**Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology**
 
 **Zhaoming Han**, Linfang Guo, Fengchun Liu, Xujie Sun, et al.
 
-Can a model answer a pathology question without seeing the slide? Across 1,200 questions, we tested 16 models by removing images, adding misleading text and changing the available answers. Models with similar accuracy often failed in different ways. [Explore the results →](https://github.com/hzmhanzhaoming-sudo/PathologyHallucinationBench#main-findings)
+Can a model answer a pathology question without seeing the slide? Across 1,200 questions, we tested 16 models by removing images, adding misleading text and changing the available answers. Models with similar accuracy often failed in different ways.
 
 <a href="https://arxiv.org/abs/2612.36374"><img src="assets/arxiv.svg" width="158" height="32" alt="arXiv  2612.36374"></a>
-<a href="https://arxiv.org/pdf/2612.36374"><img src="assets/pdf.svg" width="77" height="32" alt="PDF"></a>
 <a href="https://huggingface.co/datasets/hanzhaoming/triplet-benchmark"><img src="assets/dataset.svg" width="197" height="32" alt="Hugging Face  ·  Dataset"></a>
 <a href="https://github.com/hzmhanzhaoming-sudo/PathologyHallucinationBench"><img src="assets/code.svg" width="83" height="32" alt="Code"></a>
 
