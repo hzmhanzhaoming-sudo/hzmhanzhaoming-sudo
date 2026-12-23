@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="32" viewBox="0 0 83 32" role="img" aria-label="Code">
+  <rect width="83" height="32" rx="7" fill="#192e43"/>
+  <g transform="translate(10 7) scale(.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></g>
+  <text x="35" y="21" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">Code</text>
+</svg>
